@@ -25,4 +25,4 @@ En un navegador web abrir:
 
 `localhost/prototyper-web`
 
-ó presionar (acá)[http://localhost/prototyper-web].
+ó presionar [acá](http://localhost/prototyper-web).
