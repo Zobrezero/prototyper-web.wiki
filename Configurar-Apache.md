@@ -2,7 +2,7 @@
 
 Desde la consola "cmd.exe" como Administrador ejecute:
 
-`MKLINK \D c:\xampp\htdocs\prototyper-web c:\Users\[myUser]\[path]\prototyper-web`
+`MKLINK /D c:\xampp\htdocs\prototyper-web c:\Users\[myUser]\[path]\prototyper-web`
 
 donde [myUser] es su nombre de usuario.
 
